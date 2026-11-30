@@ -90,3 +90,9 @@ KNOWLEDGE       Obsidian · Markdown · Git
   <sub>Always curious. Always building.</sub><br/><br/>
   <a href="https://github.com/vonwen?tab=repositories">Explore my repositories ↗</a>
 </p>
+
+<p align="center">
+  <b>关注沃问公众号</b><br/>
+  <sub>微信扫码，保持连接。</sub><br/><br/>
+  <img src="profile/wechat-qrcode.jpg" width="180" height="180" alt="沃问公众号二维码，来自 vonwen.com 官网" />
+</p>
