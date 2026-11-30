@@ -91,8 +91,18 @@ KNOWLEDGE       Obsidian · Markdown · Git
   <a href="https://github.com/vonwen?tab=repositories">Explore my repositories ↗</a>
 </p>
 
-<p align="center">
-  <b>关注沃问公众号</b><br/>
-  <sub>微信扫码，保持连接。</sub><br/><br/>
-  <img src="profile/wechat-qrcode.jpg" width="180" height="180" alt="沃问公众号二维码，来自 vonwen.com 官网" />
-</p>
+<table>
+  <tr>
+    <td width="60%" align="center" valign="middle">
+      <img src="profile/activity-radar.svg" width="480" alt="GitHub 公开活动雷达图：提交、PR、Issue 与审查过的 PR" />
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <h3>关注沃问公众号</h3>
+      <p>微信扫码，保持连接。</p>
+      <img src="profile/wechat-qrcode.jpg" width="180" height="180" alt="沃问公众号二维码，来自 vonwen.com 官网" />
+      <p><a href="https://vonwen.com">vonwen.com ↗</a></p>
+    </td>
+  </tr>
+</table>
+
+<sub>雷达图每日更新：统计近 365 天 GitHub 搜索索引中的公开提交、创建的 PR 与 Issue，以及本人审查且在此期间更新过的 PR 数（并非审查次数或审查日期统计）。四轴采用同一线性刻度，不包含私有活动；搜索索引可能有延迟或遗漏，图形不代表能力评级。</sub>

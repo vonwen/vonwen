@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="title desc">
+<title id="title">Public GitHub activity radar</title>
+<desc id="desc">Commits: 18; Pull requests: 0; Issues: 1; PRs reviewed: 0. Shared linear scale. Public search index, trailing 365 days. Reviewed PR count uses PR update date, not review date.</desc>
+<rect x="1" y="1" width="478" height="358" rx="18" fill="#101827" stroke="#29394e"/>
+<text x="25" y="36" fill="#ecf4ff" font-family="sans-serif" font-size="17" font-weight="700">Contribution / Activity Radar</text>
+<polygon points="240.0,160.0 263.0,183.0 240.0,206.0 217.0,183.0" fill="none" stroke="#2a3c53"/>
+<polygon points="240.0,137.0 286.0,183.0 240.0,229.0 194.0,183.0" fill="none" stroke="#2a3c53"/>
+<polygon points="240.0,114.0 309.0,183.0 240.0,252.0 171.0,183.0" fill="none" stroke="#2a3c53"/>
+<polygon points="240,91 332,183 240,275 148,183" fill="none" stroke="#2a3c53"/>
+<path d="M148 183H332M240 91V275" stroke="#69839f" stroke-width="1.2"/>
+<polygon points="240.00,91.00 240.00,183.00 240.00,188.11 240.00,183.00" fill="#45e0c1" fill-opacity=".22" stroke="#45e0c1" stroke-width="2"/>
+<circle cx="240.00" cy="91.00" r="3.5" fill="#78b6ff"/>
+<circle cx="240.00" cy="183.00" r="3.5" fill="#78b6ff"/>
+<circle cx="240.00" cy="188.11" r="3.5" fill="#78b6ff"/>
+<circle cx="240.00" cy="183.00" r="3.5" fill="#78b6ff"/>
+<text x="240" y="66" text-anchor="middle" fill="#b8cbe2" font-family="sans-serif" font-size="12">Commits<tspan x="240" dy="18" fill="#45e0c1" font-weight="700">18</tspan></text>
+<text x="398" y="179" text-anchor="middle" fill="#b8cbe2" font-family="sans-serif" font-size="12">Pull requests<tspan x="398" dy="18" fill="#45e0c1" font-weight="700">0</tspan></text>
+<text x="240" y="297" text-anchor="middle" fill="#b8cbe2" font-family="sans-serif" font-size="12">Issues<tspan x="240" dy="18" fill="#45e0c1" font-weight="700">1</tspan></text>
+<text x="80" y="179" text-anchor="middle" fill="#b8cbe2" font-family="sans-serif" font-size="12">PRs reviewed<tspan x="80" dy="18" fill="#45e0c1" font-weight="700">0</tspan></text>
+<text x="25" y="340" fill="#71859e" font-family="monospace" font-size="10">PUBLIC / 365 DAYS / 2026-11-30 UTC / SCALE 0–18</text>
+</svg>
